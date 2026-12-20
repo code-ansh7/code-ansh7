@@ -1,7 +1,7 @@
 <div align="center"> 
   
 <img src="https://raw.githubusercontent.com/code-ansh7/code-ansh7/main/banner.png.jpeg" width="100%"/>
-
+ 
 <br>
 
 <img src="https://readme-typing-svg.demolab.com?font=Consolas&size=28&pause=1000&center=true&vCenter=true&width=700&lines=Hi+I'm+Ansh+Rastogi+%F0%9F%91%8B;Flutter+App+Developer+%F0%9F%9A%80;DSA+Learner+%F0%9F%A7%A0;Builds+Real+world+Apps+%F0%9F%9A%80" />
